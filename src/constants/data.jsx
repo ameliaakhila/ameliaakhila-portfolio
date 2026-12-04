@@ -255,6 +255,24 @@ export const PROJECTS = [
   ],
   image: "image/project/project12.webp",
   demo: "https://moomery.vercel.app",
+  },
+  {
+    "id": 14,
+    "title": "OSMA Osmanthus Tea Portal",
+    "description": "An official web portal and pop-up store showcase for authentic Taiwanese Osmanthus cheese tea, featuring an interactive menu catalog, category filtering, event schedules, and direct WhatsApp ordering integration.",
+    "tech": [
+      "Next.js 16",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS v4",
+      "Radix UI / Base UI",
+      "Animate UI",
+      "AOS",
+      "React Hook Form",
+      "Zod"
+    ],
+    "image": "image/project/project14.webp",
+    "demo": "https://osmanthustea-serang.vercel.app"
 },
   {
   id: 2,
